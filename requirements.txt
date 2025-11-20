@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+pandas
+numpy
+httpx
+requests
+cachetools
+scikit-learn
+joblib
+xgboost

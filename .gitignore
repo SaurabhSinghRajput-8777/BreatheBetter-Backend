@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Byte-compiled / Optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (CRITICAL SECURITY)
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE settings (Optional but recommended)
+.vscode/
+.idea/
